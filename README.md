@@ -17,9 +17,6 @@ Bu proje, **Future Talent Program 2026** kapsamında aldığım **“YZ ile Ür�
 - **Canlı QR önizleme:** Bilgiler değiştikçe QR kod otomatik güncellenir  
 - **Client-side çalışma:** Tüm işlemler tarayıcıda yapılır, veri sunucuya gönderilmez  
 
-## Çalıştırma
-Bu proje statik bir web sayfasıdır.
-
 1. Proje klasörünü VS Code ile açın  
 2. `index.html` dosyasını **Live Server** ile çalıştırın  
 3. Formu doldurun → QR ve önizleme otomatik güncellenecektir  
